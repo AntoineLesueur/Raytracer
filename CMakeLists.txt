@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 4.3)
 project(raytracer LANGUAGES CXX)
-set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(OpenCV_DIR "/opt/opencv-ffmpeg/lib64/cmake/opencv4")
 find_package(OpenCV REQUIRED)

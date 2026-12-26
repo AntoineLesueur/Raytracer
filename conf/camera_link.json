@@ -1,0 +1,14 @@
+{
+    "kentucky" : {
+        "link": "https://www.earthcam.com/usa/kentucky/hyden/?cam=hyden",
+        "coordinates": "37.16221841998883, -83.37327707463047"
+    },
+    "london" : {
+        "link": "https://www.earthcam.com/world/england/london/abbeyroad/?cam=abbeyroad_uk",
+        "coordinates": "51.53206114177415, -0.17725822615827402"
+    },
+    "dublin" : {
+        "link": "https://www.earthcam.com/world/ireland/dublin/?cam=templebar",
+        "coordinates": "53.34548533202292, -6.2645055561579035"
+    }
+}

@@ -3,7 +3,7 @@
 static void open_window(sf::RenderWindow &window)
 {
     sf::Event event;
-    std::string filename = "";
+    std::string filename = "/home/antoine/Projects/Raytracer/asset/video_car.mp4";
     VideoManager video(filename);
     
     if (SUCCESS != video.Load()) {
